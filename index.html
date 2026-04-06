@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webinars B2B: Tu Maquina de Generacion de Leads y Ventas</title>
+  <meta name="description" content="Guia gratuita para convertir tus webinars en un sistema recurrente de generacion de leads B2B. Estrategia pre, durante y post-webinar con KPIs reales.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Webinars B2B: Tu Maquina de Generacion de Leads y Ventas">
+  <meta property="og:description" content="Guia gratuita: el sistema completo para convertir webinars en oportunidades comerciales reales. De Reyes Brusola.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ========== RESET & BASE ========== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --color-bg: #0D1B2A;
+      --color-bg-alt: #122236;
+      --color-surface: #1B2D44;
+      --color-text: #E0E6ED;
+      --color-text-muted: #8899AA;
+      --color-text-heading: #FFFFFF;
+      --color-accent: #00E5CC;
+      --color-accent-hover: #00C4AE;
+      --color-border: rgba(255,255,255,0.08);
+
+      --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
+      --text-lg: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
+      --text-xl: clamp(1.563rem, 1.3rem + 1.3vw, 2rem);
+      --text-2xl: clamp(1.953rem, 1.5rem + 2.25vw, 2.75rem);
+      --text-3xl: clamp(2.441rem, 1.8rem + 3.2vw, 3.75rem);
+
+      --space-xs: 8px;
+      --space-sm: 16px;
+      --space-md: 24px;
+      --space-lg: 32px;
+      --space-xl: 48px;
+      --space-2xl: 64px;
+      --space-3xl: 96px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: var(--text-base);
+      line-height: 1.6;
+      color: var(--color-text);
+      background-color: var(--color-bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Outfit', system-ui, sans-serif;
+      color: var(--color-text-heading);
+      line-height: 1.15;
+      font-weight: 700;
+    }
+
+    a { color: var(--color-accent); text-decoration: none; }
+    a:hover { color: var(--color-accent-hover); }
+
+    img { max-width: 100%; height: auto; display: block; }
+
+    /* ========== SKIP LINK ========== */
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: var(--space-sm);
+      background: var(--color-accent);
+      color: var(--color-bg);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: 4px;
+      font-weight: 600;
+      z-index: 100;
+    }
+    .skip-link:focus { top: var(--space-sm); }
+
+    /* ========== LAYOUT ========== */
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 var(--space-md);
+    }
+
+    section {
+      padding: var(--space-2xl) 0;
+    }
+
+    /* ========== HEADER ========== */
+    .site-header {
+      padding: var(--space-md) 0;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: var(--text-lg);
+      color: var(--color-text-heading);
+    }
+
+    .logo span { color: var(--color-accent); }
+
+    .header-cta {
+      display: none;
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      padding: var(--space-3xl) 0 var(--space-2xl);
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: var(--space-xl);
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      font-size: var(--text-xs);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--color-accent);
+      background: rgba(0, 229, 204, 0.1);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: 4px;
+      margin-bottom: var(--space-sm);
+    }
+
+    .hero h1 {
+      font-size: var(--text-3xl);
+      font-weight: 800;
+      margin-bottom: var(--space-md);
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--color-accent);
+    }
+
+    .hero-sub {
+      font-size: var(--text-lg);
+      color: var(--color-text-muted);
+      max-width: 55ch;
+      margin-bottom: var(--space-lg);
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+
+    .hero-trust {
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+    }
+
+    .hero-trust strong {
+      color: var(--color-text);
+    }
+
+    /* ========== BUTTONS ========== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 600;
+      font-size: var(--text-base);
+      padding: 14px var(--space-lg);
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease-out, transform 0.2s ease-out;
+      text-align: center;
+      min-height: 48px;
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid var(--color-accent);
+      outline-offset: 3px;
+    }
+
+    .btn-primary {
+      background-color: var(--color-accent);
+      color: var(--color-bg);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--color-accent-hover);
+      color: var(--color-bg);
+      transform: translateY(-1px);
+    }
+
+    .btn-micro {
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+      text-align: center;
+      margin-top: 6px;
+    }
+
+    /* ========== PROBLEM SECTION ========== */
+    .problem {
+      background-color: var(--color-bg-alt);
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .problem-header {
+      max-width: 65ch;
+      margin-bottom: var(--space-xl);
+    }
+
+    .problem-header h2 {
+      font-size: var(--text-2xl);
+      margin-bottom: var(--space-sm);
+    }
+
+    .problem-grid {
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .problem-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      padding: var(--space-lg);
+    }
+
+    .problem-card-number {
+      font-family: 'Outfit', sans-serif;
+      font-size: var(--text-3xl);
+      font-weight: 800;
+      color: var(--color-accent);
+      opacity: 0.3;
+      line-height: 1;
+      margin-bottom: var(--space-xs);
+    }
+
+    .problem-card h3 {
+      font-size: var(--text-lg);
+      margin-bottom: var(--space-xs);
+    }
+
+    .problem-card p {
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+
+    /* ========== SOLUTION / WHAT YOU GET ========== */
+    .solution-header {
+      max-width: 65ch;
+      margin-bottom: var(--space-xl);
+    }
+
+    .solution-header h2 {
+      font-size: var(--text-2xl);
+      margin-bottom: var(--space-sm);
+    }
+
+    .solution-list {
+      list-style: none;
+      display: grid;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-xl);
+    }
+
+    .solution-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      padding: var(--space-sm) 0;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .solution-list li:last-child { border-bottom: none; }
+
+    .check-icon {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      background: rgba(0, 229, 204, 0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .check-icon::after {
+      content: '';
+      width: 10px;
+      height: 10px;
+      background: var(--color-accent);
+      border-radius: 50%;
+    }
+
+    /* ========== STATS ========== */
+    .stats {
+      background-color: var(--color-bg-alt);
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .stats-header {
+      text-align: center;
+      margin-bottom: var(--space-xl);
+    }
+
+    .stats-header h2 {
+      font-size: var(--text-2xl);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--space-md);
+    }
+
+    .stat-card {
+      text-align: center;
+      padding: var(--space-lg) var(--space-sm);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+    }
+
+    .stat-number {
+      font-family: 'Outfit', sans-serif;
+      font-size: var(--text-2xl);
+      font-weight: 800;
+      color: var(--color-accent);
+      line-height: 1;
+      margin-bottom: var(--space-xs);
+    }
+
+    .stat-label {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--color-text-heading);
+      margin-bottom: 4px;
+    }
+
+    .stat-desc {
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+    }
+
+    /* ========== VIDEO PLACEHOLDER ========== */
+    .video-section {
+      text-align: center;
+    }
+
+    .video-section h2 {
+      font-size: var(--text-2xl);
+      margin-bottom: var(--space-md);
+    }
+
+    .video-placeholder {
+      background: var(--color-surface);
+      border: 2px dashed var(--color-border);
+      border-radius: 12px;
+      aspect-ratio: 16/9;
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+    }
+
+    .video-placeholder-icon {
+      width: 64px;
+      height: 64px;
+      background: rgba(0, 229, 204, 0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-placeholder-icon svg {
+      width: 28px;
+      height: 28px;
+      fill: var(--color-accent);
+    }
+
+    .video-placeholder p {
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+
+    /* ========== AUTHOR ========== */
+    .author {
+      background-color: var(--color-bg-alt);
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .author-inner {
+      display: grid;
+      gap: var(--space-lg);
+      align-items: center;
+    }
+
+    .author-avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: var(--color-surface);
+      border: 2px solid var(--color-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: var(--text-xl);
+      color: var(--color-accent);
+    }
+
+    .author-name {
+      font-size: var(--text-lg);
+      margin-bottom: 4px;
+    }
+
+    .author-title {
+      font-size: var(--text-sm);
+      color: var(--color-accent);
+      font-weight: 600;
+      margin-bottom: var(--space-sm);
+    }
+
+    .author-bio {
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+      max-width: 55ch;
+    }
+
+    /* ========== FORM SECTION ========== */
+    .form-section {
+      padding: var(--space-3xl) 0;
+    }
+
+    .form-wrapper {
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .form-header {
+      text-align: center;
+      margin-bottom: var(--space-lg);
+    }
+
+    .form-header h2 {
+      font-size: var(--text-2xl);
+      margin-bottom: var(--space-sm);
+    }
+
+    .form-header p {
+      color: var(--color-text-muted);
+    }
+
+    .lead-form {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .form-field label {
+      display: block;
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--color-text);
+      margin-bottom: 6px;
+    }
+
+    .form-field input {
+      width: 100%;
+      padding: 12px var(--space-sm);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: 6px;
+      color: var(--color-text-heading);
+      font-family: 'Inter', sans-serif;
+      font-size: var(--text-base);
+      transition: border-color 0.2s ease-out;
+      min-height: 48px;
+    }
+
+    .form-field input::placeholder {
+      color: var(--color-text-muted);
+    }
+
+    .form-field input:focus {
+      outline: none;
+      border-color: var(--color-accent);
+      box-shadow: 0 0 0 3px rgba(0, 229, 204, 0.15);
+    }
+
+    .form-row {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .form-submit {
+      margin-top: var(--space-xs);
+    }
+
+    .form-submit .btn {
+      width: 100%;
+    }
+
+    .form-privacy {
+      text-align: center;
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+      margin-top: var(--space-sm);
+    }
+
+    /* ========== FAQ ========== */
+    .faq {
+      background-color: var(--color-bg-alt);
+      border-top: 1px solid var(--color-border);
+    }
+
+    .faq-header {
+      text-align: center;
+      margin-bottom: var(--space-xl);
+    }
+
+    .faq-header h2 {
+      font-size: var(--text-2xl);
+    }
+
+    .faq-list {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: var(--space-md) 0;
+      font-family: 'Outfit', sans-serif;
+      font-size: var(--text-base);
+      font-weight: 600;
+      color: var(--color-text-heading);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 48px;
+    }
+
+    .faq-question:focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      position: relative;
+      transition: transform 0.3s ease-out;
+    }
+
+    .faq-icon::before,
+    .faq-icon::after {
+      content: '';
+      position: absolute;
+      background: var(--color-accent);
+      border-radius: 2px;
+    }
+
+    .faq-icon::before {
+      width: 16px;
+      height: 2px;
+      top: 11px;
+      left: 4px;
+    }
+
+    .faq-icon::after {
+      width: 2px;
+      height: 16px;
+      top: 4px;
+      left: 11px;
+      transition: transform 0.3s ease-out;
+    }
+
+    .faq-item.active .faq-icon::after {
+      transform: rotate(90deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease-out;
+    }
+
+    .faq-answer-inner {
+      padding: 0 0 var(--space-md);
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+      line-height: 1.7;
+    }
+
+    /* ========== FOOTER ========== */
+    .site-footer {
+      padding: var(--space-lg) 0;
+      border-top: 1px solid var(--color-border);
+      text-align: center;
+    }
+
+    .site-footer p {
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+    }
+
+    /* ========== STICKY CTA (mobile) ========== */
+    .sticky-cta {
+      display: block;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--color-bg);
+      border-top: 1px solid var(--color-border);
+      padding: var(--space-sm) var(--space-md);
+      z-index: 50;
+    }
+
+    .sticky-cta .btn {
+      width: 100%;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (min-width: 768px) {
+      section { padding: var(--space-3xl) 0; }
+
+      .header-cta { display: inline-flex; }
+
+      .hero-grid {
+        grid-template-columns: 1.2fr 1fr;
+      }
+
+      .hero-cta-group {
+        flex-direction: row;
+        align-items: center;
+      }
+
+      .problem-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .form-row {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .author-inner {
+        grid-template-columns: auto 1fr;
+      }
+
+      .sticky-cta { display: none; }
+    }
+
+    @media (min-width: 1024px) {
+      .hero { padding: var(--space-3xl) 0; }
+    }
+
+    /* ========== REDUCED MOTION ========== */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Ir al contenido</a>
+
+  <!-- HEADER: solo logo + CTA, sin navegacion -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="logo">Reyes <span>Brusola</span></div>
+      <a href="#registro" class="btn btn-primary header-cta">Accede a la guia</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">Guia gratuita</span>
+          <h1>Convierte tus webinars B2B en una <em>maquina de leads</em></h1>
+          <p class="hero-sub">La mayoria de empresas organizan webinars puntuales sin estrategia de continuidad. Esta guia te muestra como construir un sistema recurrente que genera oportunidades comerciales reales cada trimestre.</p>
+          <div class="hero-cta-group">
+            <a href="#registro" class="btn btn-primary">Descarga la guia gratis</a>
+          </div>
+          <p class="btn-micro">Acceso inmediato. Sin spam. 12 paginas de estrategia aplicable.</p>
+          <p class="hero-trust"><strong>Reyes Brusola</strong> · Directora de Marketing · 15+ anos en B2B internacional</p>
+        </div>
+        <div>
+          <!-- Video placeholder -->
+          <div class="video-placeholder" role="img" aria-label="Video de presentacion de la guia (proximamente)">
+            <div class="video-placeholder-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="5,3 19,12 5,21"/></svg>
+            </div>
+            <p>Video proximamente</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROBLEM ===== -->
+    <section class="problem">
+      <div class="container">
+        <div class="problem-header">
+          <h2>Organizas un webinar, consigues asistentes y despues... silencio</h2>
+          <p>El 80% de las conversiones en webinars B2B ocurren en los dias posteriores al evento. Pero la mayoria de equipos no tienen un sistema de seguimiento. Estos son los 3 errores que cuestan oportunidades.</p>
+        </div>
+        <div class="problem-grid">
+          <div class="problem-card">
+            <div class="problem-card-number">01</div>
+            <h3>Webinars como eventos aislados</h3>
+            <p>Sin cadencia recurrente, cada webinar empieza de cero. No hay pipeline constante. No hay aprendizaje acumulado. El esfuerzo no escala.</p>
+          </div>
+          <div class="problem-card">
+            <div class="problem-card-number">02</div>
+            <h3>Sin follow-up estructurado</h3>
+            <p>Los leads calientes se enfrian porque nadie los contacta en las primeras 24 horas. Las senales de intencion de compra pasan desapercibidas.</p>
+          </div>
+          <div class="problem-card">
+            <div class="problem-card-number">03</div>
+            <h3>Contenido que se usa una vez</h3>
+            <p>60 minutos de webinar pueden generar contenido para 3 meses. Posts, clips, articulos, activos de ventas. La mayoria de empresas desperdician ese material.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOLUTION ===== -->
+    <section class="solution">
+      <div class="container">
+        <div class="solution-header">
+          <h2>Que encontraras en la guia</h2>
+          <p>Un framework completo en 6 bloques. Desde la estrategia previa hasta la medicion de ROI, con KPIs reales y procesos replicables.</p>
+        </div>
+        <ul class="solution-list">
+          <li>
+            <div class="check-icon" aria-hidden="true"></div>
+            <div>
+              <strong>Fase pre-webinar:</strong> como elegir el tema desde el dolor del cliente, perfilar la audiencia ideal y disenar un funnel de registro que cualifique desde el primer contacto.
+            </div>
+          </li>
+          <li>
+            <div class="check-icon" aria-hidden="true"></div>
+            <div>
+              <strong>Promocion multicanal:</strong> estrategia de LinkedIn, email marketing y colaboraciones con el timing exacto (3-4 semanas antes).
+            </div>
+          </li>
+          <li>
+            <div class="check-icon" aria-hidden="true"></div>
+            <div>
+              <strong>Estructura de alto impacto:</strong> los 4 bloques de un webinar que convierte (apertura, problema, solucion, CTA) con tiempos especificos.
+            </div>
+          </li>
+          <li>
+            <div class="check-icon" aria-hidden="true"></div>
+            <div>
+              <strong>Deteccion de leads calientes en tiempo real:</strong> las 6 senales de intencion de compra que tu equipo comercial debe identificar durante el evento.
+            </div>
+          </li>
+          <li>
+            <div class="check-icon" aria-hidden="true"></div>
+            <div>
+              <strong>Seguimiento obligatorio post-webinar:</strong> protocolo dia a dia (primeras 2 horas, dia 1-2, dia 3-7, dia 8-30) con automatizaciones que escalan.
+            </div>
+          </li>
+          <li>
+            <div class="check-icon" aria-hidden="true"></div>
+            <div>
+              <strong>Reutilizacion del contenido:</strong> como convertir 60 minutos de webinar en 3 meses de material para LinkedIn, blog, newsletter y activos de ventas.
+            </div>
+          </li>
+          <li>
+            <div class="check-icon" aria-hidden="true"></div>
+            <div>
+              <strong>KPIs reales y ROI:</strong> benchmarks de la industria (35% tasa de registro, 45% show-up, 12% lead-to-SQL) y la metrica estrella que deberias medir.
+            </div>
+          </li>
+        </ul>
+        <div style="text-align: center;">
+          <a href="#registro" class="btn btn-primary">Quiero la guia</a>
+          <p class="btn-micro">12 paginas. Sin relleno. Solo estrategia aplicable.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats">
+      <div class="container">
+        <div class="stats-header">
+          <h2>Los numeros de un webinar B2B bien ejecutado</h2>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number">35%</div>
+            <div class="stat-label">Tasa de registro</div>
+            <div class="stat-desc">Visitantes de landing que se registran</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">45%</div>
+            <div class="stat-label">Show-up rate</div>
+            <div class="stat-desc">Registrados que asisten al evento</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">12%</div>
+            <div class="stat-label">Lead-to-SQL</div>
+            <div class="stat-desc">Asistentes convertidos en oportunidades</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">8X</div>
+            <div class="stat-label">ROI promedio</div>
+            <div class="stat-desc">Retorno en los primeros 90 dias</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AUTHOR ===== -->
+    <section class="author">
+      <div class="container">
+        <div class="author-inner">
+          <div class="author-avatar" aria-hidden="true">RB</div>
+          <div>
+            <h3 class="author-name">Reyes Brusola</h3>
+            <p class="author-title">Directora de Marketing · B2B Internacional</p>
+            <p class="author-bio">15+ anos liderando estrategias de marketing en empresas industriales y tecnologicas con presencia internacional. Esta guia recoge el framework que funciona para convertir webinars en un canal recurrente de generacion de oportunidades cualificadas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FORM ===== -->
+    <section class="form-section" id="registro">
+      <div class="container">
+        <div class="form-wrapper">
+          <div class="form-header">
+            <h2>Accede a la guia gratis</h2>
+            <p>Rellena el formulario y recibiras acceso inmediato.</p>
+          </div>
+          <form class="lead-form" action="#" method="POST" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" autocomplete="given-name" placeholder="Tu nombre" required>
+              </div>
+              <div class="form-field">
+                <label for="email">Email profesional</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="tu@empresa.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="cargo">Cargo</label>
+                <input type="text" id="cargo" name="cargo" autocomplete="organization-title" placeholder="Ej: Director de Marketing">
+              </div>
+              <div class="form-field">
+                <label for="empresa">Empresa</label>
+                <input type="text" id="empresa" name="empresa" autocomplete="organization" placeholder="Nombre de tu empresa">
+              </div>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary">Accede a la guia ahora</button>
+              <p class="btn-micro">Sin tarjeta de credito. Sin spam. Acceso inmediato.</p>
+            </div>
+          </form>
+          <p class="form-privacy">Tu informacion esta segura. No compartimos ni vendemos tus datos a terceros. <a href="#">Politica de privacidad</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq">
+      <div class="container">
+        <div class="faq-header">
+          <h2>Preguntas frecuentes</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Es realmente gratis?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" role="region">
+              <div class="faq-answer-inner">
+                Si. La guia completa es gratuita. Solo necesitas registrarte con tu email profesional para acceder al contenido.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Para quien es esta guia?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" role="region">
+              <div class="faq-answer-inner">
+                Para directores de marketing, responsables de ventas y profesionales B2B que quieren usar webinars como canal recurrente de generacion de oportunidades. Es especialmente util si ya has hecho webinars pero sin un sistema estructurado de promocion, seguimiento y medicion.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Que formato tiene la guia?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" role="region">
+              <div class="faq-answer-inner">
+                Es una guia digital de 12 paginas a la que accedes online tras el registro. Incluye frameworks, timelines, KPIs de referencia y procesos paso a paso.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Funciona para cualquier sector B2B?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" role="region">
+              <div class="faq-answer-inner">
+                El framework es aplicable a cualquier empresa B2B con ciclos de venta medios o largos. Los principios de promocion, estructura de contenido y seguimiento comercial funcionan independientemente del sector o tamano de empresa.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Reyes Brusola · Directora de Marketing B2B</p>
+    </div>
+  </footer>
+
+  <!-- STICKY CTA (mobile only) -->
+  <div class="sticky-cta" aria-hidden="true">
+    <a href="#registro" class="btn btn-primary">Accede a la guia gratis</a>
+  </div>
+
+  <script>
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = this.closest('.faq-item');
+        var answer = item.querySelector('.faq-answer');
+        var isOpen = item.classList.contains('active');
+
+        // Close all
+        document.querySelectorAll('.faq-item.active').forEach(function(openItem) {
+          openItem.classList.remove('active');
+          openItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+          openItem.querySelector('.faq-answer').style.maxHeight = null;
+        });
+
+        // Open clicked (if was closed)
+        if (!isOpen) {
+          item.classList.add('active');
+          this.setAttribute('aria-expanded', 'true');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
+      });
+    });
+
+    // Hide sticky CTA when form is visible
+    var stickyCta = document.querySelector('.sticky-cta');
+    var formSection = document.getElementById('registro');
+
+    if (stickyCta && formSection) {
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          stickyCta.style.transform = entry.isIntersecting ? 'translateY(100%)' : 'translateY(0)';
+          stickyCta.style.transition = 'transform 0.3s ease-out';
+        });
+      }, { threshold: 0.1 });
+      observer.observe(formSection);
+    }
+  </script>
+</body>
+</html>
